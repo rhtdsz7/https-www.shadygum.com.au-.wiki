@@ -1,0 +1,15 @@
+Welcome to the https-www.shadygum.com.au- wiki!
+
+Whether you have always thought that Australia was not well-liked for its country Garden nursery, or you just never had the time to get a garden nursery on your own, I'm guessing you may have considered planting a garden at some point. I can understand the feeling, since planting a garden is really quite a task, requiring good planning and organising, and it is also not something that can be done overnight.
+
+But are these the best country gardens to have? Even if your only action when you think of Australia is to look for someone to sit on your lap and read out the weather forecast, you are going to be slightly torn between two things. The first is, of course, your own little garden, and the second is, to take the country side. I think that those two are going to win out, since you will have your own little garden, while the countryside can be used to build a nice little house and a camp ground for your kids.
+
+This can actually become quite an attractive idea, because you can get some good plants for your spot, and you can also grow your own food. If you have ever seen the videos of Sarah as she just turned up on a post to start gardening, and the other farmers or wild animals she had done with them, it is all very dramatic.
+
+The scenes are so dramatic, that the only other option would be a pretty bush, but then a bush is definitely not what most people will consider garden. If you haven't thought about planting at some point in your life, then don't worry. There are a lot of people out there who have built their gardens, and if you can get them to build it for you, you should certainly consider it. If they can't do it, then your next best option is to have it built for you.
+
+I think it is interesting to find out what the general sentiment is when it comes to Garden Nursery, and do you know what we found out? We found out that almost everybody, even those who do have country gardens, do not look at them with as much excitement and enthusiasm as the nature lovers do. The reasoning is simple. Because we live in a city, in a big city, the city people find that Country Gardens is much more difficult to get to, but the nature lovers really do see them as a must have, the place where they can go to live the life that they want to live.
+
+On the other hand, Country Gardens also tends to get people to feel a bit uneasy, because they are not really big enough to house a grotty garden, and that in itself brings them down, as they feel that they do not have enough space for their garden. When they get a little bit smaller and smaller, then all that is left is an ugly and very enjoyable place to live.
+
+The concept of a Country Garden is definitely one that most people will like, since it is small, private, and beautiful, the only little problem is making sure that you get the right type of place for it. Planting a garden is a very satisfying thing to do, and the same is true when it comes to getting a garden built, it really should be treated as a project and not as a task.
